@@ -1,0 +1,1 @@
+pip install --upgrade "jax[cuda12]"

@@ -1,0 +1,10 @@
+import mujoco
+import numpy as np
+from MujocoSim import FR3Sim
+import time
+import torch
+my_robot = FR3Sim(xml_path="assets/fr3_on_table.xml")
+my_robot.reset()
+horizon_time = 1.0
+number_of_trajectorues=horizon_time/my_robot.dt
+number_of_samples=500

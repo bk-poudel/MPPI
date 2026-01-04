@@ -1,0 +1,5 @@
+import mujoco
+import numpy as np
+from MujocoSim import FR3Sim
+import time
+my_robot = FR3Sim(xml_path="assets/fr3_on_table.xml")
