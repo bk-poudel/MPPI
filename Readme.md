@@ -1,8 +1,11 @@
-# Camera Setup
-This project uses a Mujoco simulation environment with a camera mounted on the Franka robotic hand for conducting various experiments.
-## Camera Configuration
-- **Location**: Mounted on Franka hand end-effector
-- **Simulation**: Mujoco-based physics engine
-- **Purpose**: Visual feedback for experiment validation and data collection
-## Usage
-The camera is integrated into the Mujoco simulation to capture hand-centric viewpoints during robotic tasks and admittance control experiments.
+# MPPI Project
+This project implements Model Predictive Path Integral (MPPI) control for robotic manipulation tasks using the Franka Emika Panda robot in a Mujoco simulation environment.
+## Features
+- **MPPI Controller**: Real-time path planning and control.
+- **Mujoco Simulation**: Physics-based environment for testing and validation.
+## Getting Started
+1.  **Prerequisites**: Ensure you have Python, Mujoco, and necessary dependencies installed.
+2.  **Running the Simulation**:
+    ```bash
+    python MPPI.py
+    ```
